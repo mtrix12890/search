@@ -1,0 +1,101 @@
+header {
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightskyblue;
+    width: 100%;
+    padding: 2rem;
+    gap: 17rem;
+    border-radius: 0 0 2rem 2rem;
+    box-shadow: 2px 4px 8px #0000002d;
+}
+
+header a {
+    text-decoration: none;
+    color: #000;
+    background-color: #f08080b3;
+    border-radius: 2rem;
+    padding: .9rem;
+    box-shadow: -2px 4px 12px #0000003a;
+    font-size: 2.2rem;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h1,
+h2 {
+    font-family: en;
+}
+
+h1,
+h2,
+header a {
+    text-shadow: 5px 10px 20px #00000057;
+}
+
+#search {
+    background-color: #000000cc;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    right: 0;
+    display: none;
+}
+
+#search:target {
+    display: flex;
+}
+
+#search form {
+    width: 100%;
+    max-width: 25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#search input {
+    width: 100%;
+    font-family: fa-k;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: .5rem 1rem;
+    border-radius: .25rem;
+}
+
+#search div {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+#search a,
+#search button {
+    font-size: 1.5rem;
+    padding: .25rem 1rem;
+    border-radius: .25rem;
+    color: #000;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+#search a {
+    background-color: tomato;
+}
+
+#search button {
+    background-color: lightgreen;
+}
